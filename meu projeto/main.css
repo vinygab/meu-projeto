@@ -1,0 +1,159 @@
+.social-list {
+    gap: var(--space-lg);
+    list-style: none;
+    margin-top: var(--space-md);
+}
+
+.social-list a {
+    font-weight: 600;
+}
+
+.social-list a {
+    font-weight: 600;
+}
+/* ============================================
+   7. FOOTER
+   ============================================ */
+
+.footer {
+    background-color: var(--color-text-primary);
+    color: var(--color-white);
+    padding: var(--space-lg) 0;
+    text-align: center;
+}
+
+.footer p {
+    color: var(--color-white);
+    margin-bottom: var(--space-sm);
+}
+
+.footer a {
+    color: var(--color-white);
+}
+
+/* ============================================
+   8. RESPONSIVIDADE - MOBILE FIRST
+   ============================================ */
+
+/*
+  Tablet e acima (768px)
+*/
+@media (min-width: 768px) {
+    .hero__title {
+        font-size: 4rem;
+    }
+    
+    .navbar__menu {
+        gap: var(--space-xl);
+    }
+}
+
+/*
+  Mobile (abaixo de 768px)
+*/
+@media (max-width: 767px) {
+    /* Menu mobile - escondido por padrão */
+    .navbar__menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: var(--color-white);
+        border-bottom: 1px solid var(--color-border);
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+    
+    /* Menu mobile - visível quando ativo */
+    .navbar__menu.active {
+        max-height: 300px;
+    }
+    
+    .navbar__menu li {
+        border-bottom: 1px solid var(--color-border);
+    }
+    
+    .navbar__menu a {
+        display: block;
+        padding: var(--space-md);
+    }
+    
+    /* Mostrar hamburger em mobile */
+    .hamburger {
+        display: flex;
+    }
+    
+    /* Animação do hamburger quando ativo */
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(10px, 10px);
+    }
+    
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+    
+    /* Ajustes de tipografia em mobile */
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    .hero__title {
+        font-size: 2.5rem;
+    }
+    
+    /* Grid em mobile */
+    .projects__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Navbar em mobile */
+    .navbar {
+        padding: var(--space-sm);
+    }
+}
+
+/* ============================================
+   DICAS DE APRENDIZADO
+   ============================================ */
+
+/*
+  CSS FLEXBOX:
+  - display: flex; transforma o elemento em um container flexível
+  - justify-content: controla alinhamento horizontal
+  - align-items: controla alinhamento vertical
+  - gap: espaçamento entre itens
+  
+  CSS GRID:
+  - display: grid; cria um grid layout
+  - grid-template-columns: define o número e tamanho das colunas
+  - gap: espaçamento entre itens
+  - repeat(auto-fit, minmax(300px, 1fr)): cria colunas responsivas
+  
+  MEDIA QUERIES:
+  - @media (max-width: 767px): estilos para telas pequenas
+  - @media (min-width: 768px): estilos para telas grandes
+  - Mobile-first: começar com mobile e adicionar estilos para desktop
+  
+  VARIÁVEIS CSS:
+  - :root: define variáveis globais
+  - var(--nome): usa a variável
+  - Facilita manutenção e mudanças globais
+  
+  SELETORES:
+  - .classe: seleciona por classe
+  - #id: seleciona por ID
+  - elemento: seleciona por tag
+  - elemento:hover: seleciona ao passar o mouse
+  - elemento:focus: seleciona quando em foco (teclado)
+*/

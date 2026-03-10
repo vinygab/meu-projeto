@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta tags essenciais para responsividade e compatibilidade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio minimalista - Desenvolvedor em formação">
+    <meta name="theme-color" content="#FFFFFF">
+    
+    <title>Meu Portfólio - Desenvolvedor</title>
+    
+    <!-- Favicon (você pode adicionar depois) -->
+    <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg"> -->
+    
+    <!-- Estilos globais -->
+    <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+    <!-- 
+        ESTRUTURA SEMÂNTICA:
+        - <header>: Cabeçalho com navegação
+        - <main>: Conteúdo principal
+        - <section>: Seções temáticas
+        - <article>: Conteúdo independente (blog posts)
+        - <footer>: Rodapé
+    -->
+
+    <!-- HEADER: Navegação principal -->
+    <header class="header">
+        <nav class="navbar">
+            <!-- Logo/Nome do desenvolvedor -->
+            <div class="navbar__logo">
+                <a href="#home">Seu Nome</a>
+            </div>
+
+            <!-- Menu de navegação -->
+            <ul class="navbar__menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#projects" class="nav-link">Projetos</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contato</a></li>
+            </ul>
+
+            <!-- Botão hamburger para mobile -->
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- MAIN: Conteúdo principal da página -->
+    <main>
+        <!-- SEÇÃO HERO: Apresentação inicial -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h1 class="hero__title">Olá, eu sou um Desenvolvedor</h1>
+                <p class="hero__subtitle">Aprendendo a criar experiências web incríveis com HTML, CSS e JavaScript</p>
+                <a href="#contact" class="btn btn--primary">Vamos Conversar</a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE: Quem você é -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <p>
+                    Sou um desenvolvedor iniciante apaixonado por aprender. Estou construindo meus conhecimentos 
+                    em desenvolvimento web, começando com os fundamentos: HTML semântico, CSS moderno e JavaScript vanilla.
+                </p>
+                <p>
+                    Acredito que a melhor forma de aprender é fazendo. Por isso, este portfólio é tanto um 
+                    projeto pessoal quanto um laboratório de aprendizado.
+                </p>
+
+                <!-- Habilidades -->
+                <div class="skills">
+                    <h3>Habilidades</h3>
+                    <ul class="skills__list">
+                        <li>HTML Semântico</li>
+                        <li>CSS (Flexbox, Grid)</li>
+                        <li>JavaScript Vanilla</li>
+                        <li>Responsividade</li>
+                        <li>Git & GitHub</li>
+                        <li>Pensamento Lógico</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PROJETOS: Seu trabalho -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Meus Projetos</h2>
+                <p class="section-subtitle">Projetos que desenvolvi para aprender e praticar</p>
+
+                <!-- Grid de projetos -->
+                <div class="projects__grid">
+                    <!-- Projeto 1 -->
+                    <article class="project-card">
+                        <h3>Projeto 1: Calculadora</h3>
+                        <p>Uma calculadora funcional feita com HTML, CSS e JavaScript vanilla. Aprendi sobre DOM manipulation e eventos.</p>
+                        <div class="project-card__tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-card__link">Ver Projeto →</a>
+                    </article>
+
+                    <!-- Projeto 2 -->
+                    <article class="project-card">
+                        <h3>Projeto 2: Todo List</h3>
+                        <p>Aplicação de tarefas com adição, exclusão e marcação de concluído. Praticava manipulação de arrays e localStorage.</p>
+                        <div class="project-card__tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-card__link">Ver Projeto →</a>
+                    </article>
+
+                    <!-- Projeto 3 -->
+                    <article class="project-card">
+                        <h3>Projeto 3: Página de Landing</h3>
+                        <p>Landing page responsiva com design minimalista. Foco em CSS Grid, Flexbox e mobile-first design.</p>
+                        <div class="project-card__tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Responsivo</span>
+                        </div>
+                        <a href="#" class="project-card__link">Ver Projeto →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO BLOG: Seus aprendizados -->
+        <section id="blog" class="blog">
+            <div class="container">
+                <h2>Blog</h2>
+                <p class="section-subtitle">Documentando meu processo de aprendizado</p>
+
+                <!-- Lista de artigos -->
+                <div class="blog__list">
+                    <!-- Artigo 1 -->
+                    <article class="blog-post">
+                        <time class="blog-post__date">15 de Março, 2026</time>
+                        <h3 class="blog-post__title">Entendendo CSS Flexbox</h3>
+                        <p class="blog-post__excerpt">
+                            Neste artigo, exploro os conceitos fundamentais do Flexbox, como funciona a propriedade flex-direction, 
+                            justify-content e align-items. Incluo exemplos práticos de layouts comuns.
+                        </p>
+                        <a href="#" class="blog-post__link">Ler Mais →</a>
+                    </article>
+
+                    <!-- Artigo 2 -->
+                    <article class="blog-post">
+                        <time class="blog-post__date">10 de Março, 2026</time>
+                        <h3 class="blog-post__title">JavaScript: Manipulando o DOM</h3>
+                        <p class="blog-post__excerpt">
+                            Um guia prático sobre como selecionar elementos HTML com JavaScript, adicionar event listeners 
+                            e modificar o conteúdo da página dinamicamente.
+                        </p>
+                        <a href="#" class="blog-post__link">Ler Mais →</a>
+                    </article>
+
+                    <!-- Artigo 3 -->
+                    <article class="blog-post">
+                        <time class="blog-post__date">5 de Março, 2026</time>
+                        <h3 class="blog-post__title">Mobile-First Design: Por Onde Começar</h3>
+                        <p class="blog-post__excerpt">
+                            Aprendi que começar pelo mobile torna o design mais focado e a responsividade mais natural. 
+                            Neste post, compartilho minha abordagem e dicas práticas.
+                        </p>
+                        <a href="#" class="blog-post__link">Ler Mais →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONTATO: Formulário e links -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Vamos Conversar</h2>
+                <p class="section-subtitle">Tenho interesse em novas oportunidades e aprendizados</p>
+
+                <!-- Formulário de contato -->
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary">Enviar Mensagem</button>
+                </form>
+
+                <!-- Links sociais -->
+                <div class="social-links">
+                    <h3>Conecte-se comigo</h3>
+                    <ul class="social-list">
+                        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER: Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Seu Nome. Todos os direitos reservados.</p>
+            <p>Feito com ❤️ e muito aprendizado</p>
+        </div>
+    </footer>
+
+    <!-- Scripts JavaScript -->
+    <script src="/src/script.js"></script>
+</body>
+</html>
